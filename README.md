@@ -179,6 +179,8 @@ Google Font Kanit（300–900）按 Latin 子集下载到 `public/fonts/kanit-*.
 
 ### 本地 Git / TortoiseGit
 
-- Git for Windows 已安装在 `C:\Program Files\Git`，全局身份为 `szedaydream <3338919733@qq.com>`，HTTPS 凭据使用 Git Credential Manager（`credential.helper=manager`，已保存 GitHub 账号 `szedaydream`）。
-- 项目根目录 `D:\个人主页` 已初始化为 Git 仓库，默认分支 `main`，远端 `origin` 指向 `https://github.com/szedaydream/exp-wall.git`。
-- 在资源管理器里右键项目目录使用 TortoiseGit 的 Commit / Push / Pull；也可以直接使用 `git status`、`git add .`、`git commit -m "..."`、`git push`。
+- Git for Windows `2.51.1` 已安装于 `C:\Program Files\Git`；TortoiseGit `2.19.1.0 (64 bit)` 已安装于 `C:\Program Files\TortoiseGit`，TortoiseGit 的 Git.exe 路径已设置为 `C:\Program Files\Git\bin`。
+- 全局身份为 `szedaydream <3338919733@qq.com>`；HTTPS 凭据使用 Git Credential Manager（`credential.helper=manager`，已保存 GitHub 账号 `szedaydream`），Git 与 TortoiseGit 共用。
+- 项目根目录 `D:\个人主页` 已初始化为 Git 仓库，默认分支 `main`，远端 `origin` 指向 `https://github.com/szedaydream/exp-wall.git`。当前仓库为公开仓库。
+- 常用流程：在资源管理器里右键项目目录 → TortoiseGit → Commit 提交；再 Sync/Push 推送到 `main`，GitHub Actions 会自动部署。也可以直接使用 `git status`、`git add .`、`git commit -m "..."`、`git push`。
+- 如果安装后右键菜单或文件状态图标没有立即出现，重新打开一个资源管理器窗口或重启资源管理器/注销重新登录即可。
