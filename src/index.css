@@ -1,0 +1,317 @@
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/kanit-300.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/kanit-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/kanit-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/kanit-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/kanit-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/kanit-800.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kanit";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/kanit-900.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    height: 100%;
+    background-color: #0c0c0c;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-width: 320px;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0c0c0c;
+    color: #d7e2ea;
+    font-family:
+      "Kanit", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  #root {
+    height: 100%;
+    min-height: 100vh;
+    background-color: #0c0c0c;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font: inherit;
+  }
+
+  ::selection {
+    background-color: #bbccd7;
+    color: #0c0c0c;
+  }
+}
+
+@layer components {
+  /* 外层主容器：必须使用 overflow-x: clip，避免破坏内部 sticky 定位 */
+  .app-shell {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
+    background-color: #0c0c0c;
+  }
+
+  .hero-heading {
+    background-image: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(to right, rgba(215, 226, 234, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(215, 226, 234, 0.045) 1px, transparent 1px);
+    background-size: 88px 88px;
+    -webkit-mask-image: radial-gradient(
+      ellipse at 50% 45%,
+      #000 0%,
+      transparent 72%
+    );
+    mask-image: radial-gradient(ellipse at 50% 45%, #000 0%, transparent 72%);
+  }
+
+  /* 移动端项目胶片条横向滚动时隐藏滚动条 */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #0c0c0c;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid #0c0c0c;
+  border-radius: 999px;
+  background-color: #2b2f33;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #646973;
+}
+
+
+/* 全视口布料：内部滚动容器承载真正的页面 DOM */
+.cloth-stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background-color: #0c0c0c;
+}
+
+.cloth-scroller {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+  background-color: #0c0c0c;
+  transform-origin: 50% 50%;
+}
+
+.cloth-ink {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: transparent;
+}
+
+
+/* 鼠标拖动布料时不要触发网页文字选区 */
+.is-ink-dragging .cloth-scroller,
+.is-ink-dragging .cloth-scroller * {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* 联系弹窗：原生 <dialog> 置于 top layer，由 React portal 挂到 body，避开布料滤镜 */
+.contact-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d7e2ea;
+  overflow: hidden;
+}
+
+.contact-dialog:not([open]) {
+  display: none;
+}
+
+.contact-dialog[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 40px);
+}
+
+.contact-dialog::backdrop {
+  background: rgba(4, 5, 9, 0.78);
+  backdrop-filter: blur(14px) saturate(1.05);
+  -webkit-backdrop-filter: blur(14px) saturate(1.05);
+}
+
+.contact-dialog[open] .contact-card {
+  animation: contact-card-in 0.28s cubic-bezier(0.22, 0.9, 0.28, 1) both;
+}
+
+.contact-dialog[open]::backdrop {
+  animation: contact-backdrop-in 0.22s ease-out both;
+}
+
+@keyframes contact-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes contact-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes contact-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 639px) {
+  .contact-dialog[open] {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .contact-dialog[open] .contact-card {
+    width: 100%;
+    max-width: none;
+    max-height: 88dvh;
+    border-radius: 28px 28px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    animation-name: contact-sheet-in;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-dialog[open] .contact-card,
+  .contact-dialog[open]::backdrop {
+    animation: none;
+  }
+}
+

@@ -1,0 +1,346 @@
+{
+  "gunsmith": [
+    {
+      "src": "/reels/gunsmith/01.webp",
+      "step": "打开：M4A1，已装 0/26"
+    },
+    {
+      "src": "/reels/gunsmith/02.webp",
+      "step": "点「枪口」槽位，弹窗里挑「沙暴垂直补偿器」"
+    },
+    {
+      "src": "/reels/gunsmith/03.webp",
+      "step": "装上后属性立刻变（已装 1/26）"
+    },
+    {
+      "src": "/reels/gunsmith/04.webp",
+      "step": "点「枪管」，挑「AR加百列长枪管组合」"
+    },
+    {
+      "src": "/reels/gunsmith/05.webp",
+      "step": "已装 2/26"
+    },
+    {
+      "src": "/reels/gunsmith/06.webp",
+      "step": "点「上导轨」，挑「DBAL-X2紫色激光镭指」"
+    },
+    {
+      "src": "/reels/gunsmith/07.webp",
+      "step": "已装 3/26"
+    },
+    {
+      "src": "/reels/gunsmith/08.webp",
+      "step": "点「左贴片」，挑「游侠护木片」"
+    },
+    {
+      "src": "/reels/gunsmith/09.webp",
+      "step": "已装 4/26"
+    },
+    {
+      "src": "/reels/gunsmith/10.webp",
+      "step": "点「弹匣」，挑「M4扩容45发弹匣」"
+    },
+    {
+      "src": "/reels/gunsmith/11.webp",
+      "step": "已装 5/26"
+    },
+    {
+      "src": "/reels/gunsmith/12.webp",
+      "step": "点「枪托」，挑「M16A4稳定枪托」"
+    },
+    {
+      "src": "/reels/gunsmith/13.webp",
+      "step": "已装 6/26"
+    },
+    {
+      "src": "/reels/gunsmith/14.webp",
+      "step": "点「后握把」，挑「幻影后握把」"
+    },
+    {
+      "src": "/reels/gunsmith/15.webp",
+      "step": "已装 7/26"
+    },
+    {
+      "src": "/reels/gunsmith/16.webp",
+      "step": "点「AI 改枪顾问」，右侧滑出"
+    },
+    {
+      "src": "/reels/gunsmith/17.webp",
+      "step": "输入「帮我改把 M4A1，中近距离，满改」"
+    },
+    {
+      "src": "/reels/gunsmith/18.webp",
+      "step": "发送 → 正在分析需求"
+    },
+    {
+      "src": "/reels/gunsmith/19.webp",
+      "step": "回答出来：每条建议都带来源"
+    },
+    {
+      "src": "/reels/gunsmith/20.webp",
+      "step": "查改枪码：最接近的几套真实配装"
+    },
+    {
+      "src": "/reels/gunsmith/21.webp",
+      "step": "打开「数值录入」"
+    },
+    {
+      "src": "/reels/gunsmith/22.webp",
+      "step": "枪械选 M4A1"
+    },
+    {
+      "src": "/reels/gunsmith/23.webp",
+      "step": "把游戏实测的操控速度（46）填进来"
+    }
+  ],
+  "eval": [
+    {
+      "src": "/reels/eval/01.webp",
+      "step": "打开评测框架，进入「开始测评」"
+    },
+    {
+      "src": "/reels/eval/02.webp",
+      "step": "选内置测试集，使用数量 2 张"
+    },
+    {
+      "src": "/reels/eval/03.webp",
+      "step": "勾 A1_noise+jpeg、A2_blur+noise 两组退化"
+    },
+    {
+      "src": "/reels/eval/04.webp",
+      "step": "勾 NoOp（下界）、Oracle（上界）、RL-Restore（适配器）"
+    },
+    {
+      "src": "/reels/eval/05.webp",
+      "step": "命名、每任务 1 次试次，点「开始测评」"
+    },
+    {
+      "src": "/reels/eval/06.webp",
+      "step": "右侧实时打评测日志（3 系统 × 4 任务 × 12 次）"
+    },
+    {
+      "src": "/reels/eval/07.webp",
+      "step": "结果表：dPSNR 0 → 1.678 → 2.335；下面是哈希凭证 + 失败分类"
+    },
+    {
+      "src": "/reels/eval/08.webp",
+      "step": "保存的中间记录 A1_noise+jpeg：退化输入 27.80 → RL-Restore 输出 29.81"
+    },
+    {
+      "src": "/reels/eval/09.webp",
+      "step": "保存的中间记录 A2_blur+noise：退化输入 21.65 → RL-Restore 输出 24.76"
+    }
+  ],
+  "dsh": [
+    {
+      "src": "/reels/dsh/01.webp",
+      "step": "打开 specgate 试用台"
+    },
+    {
+      "src": "/reels/dsh/02.webp",
+      "step": "输入项目路径 demo-lab"
+    },
+    {
+      "src": "/reels/dsh/03.webp",
+      "step": "点「检查地基」：lint · exit 0 成功"
+    },
+    {
+      "src": "/reels/dsh/04.webp",
+      "step": "检查结果：7 项出口条件逐项 PASS"
+    },
+    {
+      "src": "/reels/dsh/05.webp",
+      "step": "点地基文件 00-charter.md"
+    },
+    {
+      "src": "/reels/dsh/06.webp",
+      "step": "视图「原文」：直接看 markdown"
+    },
+    {
+      "src": "/reels/dsh/07.webp",
+      "step": "视图「结构」：按表单一行一行填"
+    },
+    {
+      "src": "/reels/dsh/08.webp",
+      "step": "点「数据 树」→「图」视图：节点四件套"
+    },
+    {
+      "src": "/reels/dsh/09.webp",
+      "step": "点节点 D-1 → 跳到该节点的「结构」编辑"
+    },
+    {
+      "src": "/reels/dsh/10.webp",
+      "step": "点「跑规则」：R-1 RED（node --test 失败）"
+    },
+    {
+      "src": "/reels/dsh/11.webp",
+      "step": "生成变更请求 → 活动切片 T-1（strict）"
+    },
+    {
+      "src": "/reels/dsh/12.webp",
+      "step": "校验改动：改动 0 个，规则红 → 不通过，记入账本"
+    },
+    {
+      "src": "/reels/dsh/13.webp",
+      "step": "看账本：两条 T-1 记录"
+    },
+    {
+      "src": "/reels/dsh/14.webp",
+      "step": "用向导建地基 → 检查清单 C1–C7"
+    },
+    {
+      "src": "/reels/dsh/15.webp",
+      "step": "重新回答 → 回到第一题「你要做什么？」"
+    },
+    {
+      "src": "/reels/dsh/16.webp",
+      "step": "填一句目标 → 继续"
+    }
+  ],
+  "ai4s": [
+    {
+      "src": "/reels/ai4s/01.webp",
+      "step": "跑 generate_dataset（Square，20 次尝试）"
+    },
+    {
+      "src": "/reels/ai4s/02.webp",
+      "step": "DataGenerator 载入源数据，trial 1–3 陆续出来"
+    },
+    {
+      "src": "/reels/ai4s/03.webp",
+      "step": "跑到第 7 次：3 成功 / 4 失败"
+    },
+    {
+      "src": "/reels/ai4s/04.webp",
+      "step": "20 次跑完：14 成功 / 6 失败 → 70.0%，平均 154.36 步"
+    },
+    {
+      "src": "/reels/ai4s/05.webp",
+      "step": "生成的轨迹（1/4）：开始"
+    },
+    {
+      "src": "/reels/ai4s/06.webp",
+      "step": "生成的轨迹（2/4）：接近"
+    },
+    {
+      "src": "/reels/ai4s/07.webp",
+      "step": "生成的轨迹（3/4）：放置"
+    },
+    {
+      "src": "/reels/ai4s/08.webp",
+      "step": "生成的轨迹（4/4）：完成"
+    },
+    {
+      "src": "/reels/ai4s/09.webp",
+      "step": "Blender 渲染的 Burette 模型"
+    },
+    {
+      "src": "/reels/ai4s/10.webp",
+      "step": "变体 A（可操作）：有阀门 + RevoluteJoint → 能转 → pass"
+    },
+    {
+      "src": "/reels/ai4s/11.webp",
+      "step": "变体 B（静态）：有阀门无关节 → 不能转 → affordance failure"
+    },
+    {
+      "src": "/reels/ai4s/12.webp",
+      "step": "变体 C（无阀门）：没阀门没关节 → 找不到 → protocol failure"
+    },
+    {
+      "src": "/reels/ai4s/13.webp",
+      "step": "读 USD：A 有 RevoluteJoint（轴 Z，0–180°），B 有阀门无关节，C 连阀门都没有"
+    }
+  ],
+  "signup": [
+    {
+      "src": "/reels/signup/01.webp",
+      "step": "启动 listener：监听 127.0.0.1:8080/qq-webhook"
+    },
+    {
+      "src": "/reels/signup/02.webp",
+      "step": "QQ 里把招募消息（带问卷星链接）私聊发给机器人"
+    },
+    {
+      "src": "/reels/signup/03.webp",
+      "step": "listener 收到私聊（原文）→ 调 LLM 判断「限不限女生」"
+    },
+    {
+      "src": "/reels/signup/04.webp",
+      "step": "正则从消息里抽出问卷星链接"
+    },
+    {
+      "src": "/reels/signup/05.webp",
+      "step": "Playwright 打开问卷：Found 9 questions"
+    },
+    {
+      "src": "/reels/signup/06.webp",
+      "step": "[Q1] 学号 → Filled（学号打码）"
+    },
+    {
+      "src": "/reels/signup/07.webp",
+      "step": "[Q2] 姓名 → Filled: 孙泽恩"
+    },
+    {
+      "src": "/reels/signup/08.webp",
+      "step": "[Q3] 班级 → Filled（打码）"
+    },
+    {
+      "src": "/reels/signup/09.webp",
+      "step": "[Q4] 联系电话 → Filled（打码）"
+    },
+    {
+      "src": "/reels/signup/10.webp",
+      "step": "[Q5] qq账号 → Filled（打码）"
+    },
+    {
+      "src": "/reels/signup/11.webp",
+      "step": "[Q6] (single)：最后一题 → Selected: 是"
+    },
+    {
+      "src": "/reels/signup/12.webp",
+      "step": "提交成功：问卷星显示「您的答卷已经提交」"
+    }
+  ],
+  "fuzzing": [
+    {
+      "src": "/reels/fuzzing/01.webp",
+      "step": "ls 看项目"
+    },
+    {
+      "src": "/reels/fuzzing/02.webp",
+      "step": "config.py：被测的是 math vs numpy"
+    },
+    {
+      "src": "/reels/fuzzing/03.webp",
+      "step": "开始跑 fuzzer：-runs=20000，3 个种子语料，libFuzzer 启动"
+    },
+    {
+      "src": "/reels/fuzzing/04.webp",
+      "step": "跑起来后：每发现一条差异就打一行「[差异] 已保存」"
+    },
+    {
+      "src": "/reels/fuzzing/05.webp",
+      "step": "跑 analyzer：总差异 38479、唯一指纹 3 个"
+    },
+    {
+      "src": "/reels/fuzzing/06.webp",
+      "step": "cat 报告：one_fails 34998、float_approx 3481"
+    },
+    {
+      "src": "/reels/fuzzing/07.webp",
+      "step": "分类分布图"
+    },
+    {
+      "src": "/reels/fuzzing/08.webp",
+      "step": "差异 1/3：one_fails · 输入 'inf' → math 抛 ValueError，numpy 返回 nan"
+    },
+    {
+      "src": "/reels/fuzzing/09.webp",
+      "step": "差异 2/3：one_fails · 输入 '-inf' → 同样"
+    },
+    {
+      "src": "/reels/fuzzing/10.webp",
+      "step": "差异 3/3：float_approx · 输入 'nan' → math 得 nan，numpy 得 np.float64(nan)"
+    }
+  ]
+}
